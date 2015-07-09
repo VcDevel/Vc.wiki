@@ -6,3 +6,4 @@ Users of Vc will find the most important documentation in the API Documentation,
 
 If you want to hack on Vc the following pages may be relevant:
 * [[Repository Layout]]
+* [Dashboard](https://cdash.gsi.de/index.php?project=Vc)
