@@ -11,9 +11,3 @@ Features and non-trivial bug fixes are developed on branches. A branch name shou
 ## release branches
 
 *TODO*
-
-## current reality
-
-At this point (July 2015), there exists a *staging* branch which is meant to enable nightly builds before hitting *master*. This effectively made development more complicated rather than improve the quality.
-
-Furthermore, feature branches did not use the prefixing scheme documented above.
