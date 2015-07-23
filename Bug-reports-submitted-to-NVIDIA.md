@@ -5,7 +5,9 @@ NVIDIA bug #1667662
 
 Submission date: Jul 22, 2015
 
-Status: Open
+Status: Closed - fixed
+
+The bugfix will be delivered with CUDA 7.5
 
 ### Summary
 Compilation fails when using unnamed type template parameters in host code
@@ -47,7 +49,9 @@ NVIDIA bug #1667660
 
 Submission date: Jul 22, 2015
 
-Status: Open
+Status: Open - in progress
+
+NVIDIA were able to reproduce the bug locally and to identify the root cause. The fix is currently being developed, they are aiming to deliver it with CUDA 7.5.
 
 ### Summary
 Compilation fails on alias templates
