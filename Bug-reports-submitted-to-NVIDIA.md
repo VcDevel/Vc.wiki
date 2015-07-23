@@ -101,7 +101,9 @@ NVIDIA bug #1668080
 
 Submission date: Jul 23, 2015
 
-Status: Open
+Status: Open - in progress
+
+NVIDIA were able to reproduce the error and assigned the task to the appropriate developer team.
 
 ### Summary
 Consider the minimal example in Duplication Steps. When compiling with nvcc, gcc 4.9 and the C++11 standard compilation will fail. Error log:
