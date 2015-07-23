@@ -74,7 +74,16 @@ This can be worked around by placing the using decltype directive in a struct an
     template<typename F, typename A>
     using tester = decltype(test<F, A>(1));
     
-    template<typename X, typename Y>
+    template<typename X, typename Y>template<typename... Ts> struct A
+{
+    template<typename U, template<typename, typename, U> class C, U value>
+    using B = C<Ts..., value>;
+};
+
+int main()
+{
+    return 0;
+}
     typename
     std::enable_if<tester<X, Y>::value, Y>::type foo()
     {
@@ -90,6 +99,40 @@ This can be worked around by placing the using decltype directive in a struct an
 I am using CUDA Toolkit 7.0 as delivered by my distribution (Arch Linux):
 
 cuda 7.0.28-2
+
+### Operating System Details
+I am using Arch Linux on the x86_64 platform.
+
+## Compilation fails when using non-type template parameters
+
+### Metainformation
+NVIDIA bug #1668080
+
+Submission date: Jul 23, 2015
+
+Status: Open
+
+### Summary
+Consider the minimal example in Duplication Steps. When compiling with nvcc, gcc 4.9 and the C++11 standard compilation will fail. Error log:
+
+non-type_template_parameter.cu(4): : constant "value" is not a type name
+
+This is true for both CUDA 7.0 and CUDA 7.5 RC
+
+### Duplication Steps
+template<typename... Ts> struct A
+{
+    template<typename U, template<typename, typename, U> class C, U value>
+    using B = C<Ts..., value>;
+};
+
+int main()
+{
+    return 0;
+}
+
+### CUDA Toolkit Details
+I tested this with CUDA 7.0 as delivered by my distribution and the generic CUDA 7.5 RC.
 
 ### Operating System Details
 I am using Arch Linux on the x86_64 platform.
