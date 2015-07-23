@@ -19,7 +19,7 @@ When looking at the preprocessed files nvcc transformed the second struct constr
 
 This can be worked around by giving the unnamed type parameter a name.
 
-### Duplication steps:
+### Duplication Steps
     template<class T, int>
     class A
     {
@@ -34,12 +34,12 @@ This can be worked around by giving the unnamed type parameter a name.
         return 0;
     }
 
-### CUDA Toolkit Details:
+### CUDA Toolkit Details
 I am using CUDA Toolkit 7.0 as delivered by my distribution (Arch Linux):
 
 cuda 7.0.28-2
 
-### Operating System Details:
+### Operating System Details
 I am using Arch Linux on the x86_64 platform.
 
 ## Compilation fails on alias templates
@@ -56,12 +56,12 @@ NVIDIA were able to reproduce the bug locally and to identify the root cause. Th
 ### Summary
 Compilation fails on alias templates
 
-### Description:
+### Description
 Consider the minimal example in Duplication Steps. When compiling with nvcc and gcc4.9 and the C++11 standard compilation will fail. Unfortunately I can not include the error log here as the bug tracker's spam filter will not allow me to submit the bug but it goes along the lines of 'template argument 1 is invalid'. When looking at the preprocessed files (passing the keep option) it seems that cudafe++ simply strips the template arguments from the alias and thus compilation fails.
 
 This can be worked around by placing the using decltype directive in a struct and then modify the using tester directive to point to the struct member.
 
-### Duplication steps
+### Duplication Steps
     #include <type_traits>
     #include <utility>
     
@@ -74,16 +74,7 @@ This can be worked around by placing the using decltype directive in a struct an
     template<typename F, typename A>
     using tester = decltype(test<F, A>(1));
     
-    template<typename X, typename Y>template<typename... Ts> struct A
-{
-    template<typename U, template<typename, typename, U> class C, U value>
-    using B = C<Ts..., value>;
-};
-
-int main()
-{
-    return 0;
-}
+    template<typename X, typename Y>
     typename
     std::enable_if<tester<X, Y>::value, Y>::type foo()
     {
@@ -120,16 +111,16 @@ non-type_template_parameter.cu(4): : constant "value" is not a type name
 This is true for both CUDA 7.0 and CUDA 7.5 RC
 
 ### Duplication Steps
-template<typename... Ts> struct A
-{
-    template<typename U, template<typename, typename, U> class C, U value>
-    using B = C<Ts..., value>;
-};
-
-int main()
-{
-    return 0;
-}
+    template<typename... Ts> struct A
+    {
+        template<typename U, template<typename, typename, U> class C, U value>
+        using B = C<Ts..., value>;
+    };
+    
+    int main()
+    {
+        return 0;
+    }
 
 ### CUDA Toolkit Details
 I tested this with CUDA 7.0 as delivered by my distribution and the generic CUDA 7.5 RC.
