@@ -10,4 +10,13 @@ Features and non-trivial bug fixes are developed on branches. A branch name shou
 
 ## release branches
 
-*TODO*
+### Naming
+Release branches use the version number (including only the minor release number, but not the patch number) as the branch name.
+
+### Backporting
+Since the release branch must diverge from the master branch (because of the different version numbers), backports should not be done via merges. Instead the following pattern can be quite useful (until the branches have diverged too much):
+```bash
+git checkout 1.0
+git reset --hard origin/master
+git rebase -i origin/1.0
+```
