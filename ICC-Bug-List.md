@@ -1,5 +1,7 @@
 Since the Intel bug tracker for ICC is locked up I'll use this space to document some of the bugs I come across and reported. The numbers correspond to the *Issue ID* in the [Intel Business Portal](https://businessportal.intel.com/).
 
+## Pending a Resolution
+
 ### `[6000144543]` Pack expansion gets confused by an additional `sizeof...` expression
 
 ICC tries to `static_cast<int *>(double())`. If you replace `sizeof...(Ts)` with any integer it compiles just fine.
@@ -17,6 +19,8 @@ void bar()
   baz(double(), &e);
 }
 ```
+
+## Resolved
 
 ### `[6000116040]` constructor inheritance fails for recursive inheritance and type alias
 
