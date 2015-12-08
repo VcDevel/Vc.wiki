@@ -17,3 +17,24 @@ void bar()
   baz(double(), &e);
 }
 ```
+
+### `[6000116040]` constructor inheritance fails for recursive inheritance and type alias
+
+**Resolved** with ICC 16 Update 1
+
+The following test case does not compile:
+```C++
+template <int N> struct A;
+template <> struct A<0> {};
+template <int N> struct A : public A<N - 1> {
+ using Base = A<N -1>;
+ using Base::A;
+};
+```
+The output is:
+```
+main.cpp(8): error: declaration of a member with the same name as its class
+   using Base::A;
+                ^
+```
+If the line `using Base::A` is changed to `using A<N -1>::A`, it compiles fine.
