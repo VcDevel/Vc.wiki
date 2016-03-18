@@ -48,8 +48,10 @@ git rebase -i origin/1.0
 ```
 
 ## Coding Style
+_TODO_, but look at `clang-format` and the `.clang-format` file in the repository.
 
 ## Commit Logs
+_TODO_, but take a look here: http://chris.beams.io/posts/git-commit/
 
 ## Dashboard & Continuous Builds
 
