@@ -1,5 +1,5 @@
 ## `AVX::int_v::Size` changed
-In 0.7 the number of elements in `int_v` and `float_v` was guaranteed to be equal. Since this does not reflect actual reality of SIMD hardware, the guarantee was dropped in Vc 1.0. Consequently, conversions between `(u)int_v` and `float_v` are not implicit anymore. If you should do an explicit conversion using e.g. `simd_cast` you risk dropping data or generating zeros. Instead you likely want to use the new `SimdArray` class template. Example:
+In 0.7 the number of elements in `int_v` and `float_v` was guaranteed to be equal. Since this does not reflect actual reality of SIMD hardware, the guarantee was dropped in Vc 1.0. Consequently, conversions between `(u)int_v` and `float_v` are not implicit anymore. If you explicitly convert using e.g. `simd_cast` you risk dropping data or generating zeros. Instead you likely want to use the new `SimdArray` class template. Example:
 
 ```cxx
 using float_v = Vc::float_v;
