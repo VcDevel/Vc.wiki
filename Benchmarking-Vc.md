@@ -1,4 +1,4 @@
-Benchmarking is harder than it should be. However, a main reason is the complexity of current CPUs that are able to squeeze out the last 0.1% of performance at highest power-efficiency. So, to get more understandable and reliable numbers we need to dial back a bit on the CPU and increase power usage a bit. Here's the script I use:
+Benchmarking is harder than it should be. The main reason is the complexity of current CPUs that are able to squeeze out the last 0.1% of performance at highest power-efficiency. So, to get more understandable and reliable numbers we need to dial back a bit on the CPU and increase power usage a bit. Here's the script I use:
 
 ```sh
 #!/bin/sh
