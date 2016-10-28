@@ -1,10 +1,23 @@
 # Data-Parallel Programming with Vector Classes (Vc)
 
+[![license](https://img.shields.io/github/license/VcDevel/Vc.svg)]()
+[![language](https://img.shields.io/badge/language-C%2B%2B11-blue.svg)]()
+[![GitHub release](https://img.shields.io/github/release/VcDevel/Vc.svg)]()
+
+[![GCC Support](https://img.shields.io/badge/GCC-%3E=_4.8.1-orange.svg)]()
+[![Clang Support](https://img.shields.io/badge/Clang-%3E=_3.5-orange.svg)]()
+[![ICC Support](https://img.shields.io/badge/ICC-%3E=_15.0.3-orange.svg)]()
+[![MSVC Support](https://img.shields.io/badge/MSVC-%3E=_2015-orange.svg)]()
+
+[![Build Status](https://travis-ci.org/VcDevel/Vc.svg?branch=master)](https://travis-ci.org/VcDevel/Vc)
+[![Build status](https://ci.appveyor.com/api/projects/status/fg43pmufkxj91n37?svg=true)](https://ci.appveyor.com/project/mattkretz/vc)
+
 The following pages document background information on Vc and Vc development.
 
 ## Documentation
 Users of Vc will find the most important documentation in the API Documentation, which is generated via doxygen from the sources. Here are the most recent doxygen results:
 * [master](https://web-docs.gsi.de/~mkretz/Vc-master)
+* [1.3.0 release](https://web-docs.gsi.de/~mkretz/Vc-1.3.0)
 * [1.2.0 release](https://web-docs.gsi.de/~mkretz/Vc-1.2.0)
 * [1.1.0 release](https://web-docs.gsi.de/~mkretz/Vc-1.1.0)
 * [1.0 branch](https://web-docs.gsi.de/~mkretz/Vc-1.0)
