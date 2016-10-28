@@ -1,13 +1,13 @@
 # Data-Parallel Programming with Vector Classes (Vc)
 
-[![license](https://img.shields.io/github/license/VcDevel/Vc.svg)]()
-[![language](https://img.shields.io/badge/language-C%2B%2B11-blue.svg)]()
-[![GitHub release](https://img.shields.io/github/release/VcDevel/Vc.svg)]()
+[![license](https://img.shields.io/github/license/VcDevel/Vc.svg)](https://github.com/VcDevel/Vc/blob/master/LICENSE)
+[![language](https://img.shields.io/badge/language-C%2B%2B11-blue.svg)](https://isocpp.org/)
+[![GitHub release](https://img.shields.io/github/release/VcDevel/Vc.svg)](https://github.com/VcDevel/Vc/releases/)
 
-[![GCC Support](https://img.shields.io/badge/GCC-%3E=_4.8.1-orange.svg)]()
-[![Clang Support](https://img.shields.io/badge/Clang-%3E=_3.5-orange.svg)]()
-[![ICC Support](https://img.shields.io/badge/ICC-%3E=_15.0.3-orange.svg)]()
-[![MSVC Support](https://img.shields.io/badge/MSVC-%3E=_2015-orange.svg)]()
+![GCC Support](https://img.shields.io/badge/GCC-%3E=_4.8.1-orange.svg)
+![Clang Support](https://img.shields.io/badge/Clang-%3E=_3.5-orange.svg)
+![ICC Support](https://img.shields.io/badge/ICC-%3E=_15.0.3-orange.svg)
+![MSVC Support](https://img.shields.io/badge/MSVC-%3E=_2015-orange.svg)
 
 [![Build Status](https://travis-ci.org/VcDevel/Vc.svg?branch=master)](https://travis-ci.org/VcDevel/Vc)
 [![Build status](https://ci.appveyor.com/api/projects/status/fg43pmufkxj91n37?svg=true)](https://ci.appveyor.com/project/mattkretz/vc)
