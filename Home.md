@@ -11,6 +11,7 @@
 
 [![Build Status](https://travis-ci.org/VcDevel/Vc.svg?branch=master)](https://travis-ci.org/VcDevel/Vc)
 [![Build status](https://ci.appveyor.com/api/projects/status/fg43pmufkxj91n37?svg=true)](https://ci.appveyor.com/project/mattkretz/vc)
+[![Build status](https://img.shields.io/badge/build-CDash-3867d1.svg)](https://cdash.gsi.de/?project=Vc)
 
 The following pages document background information on Vc and Vc development.
 
