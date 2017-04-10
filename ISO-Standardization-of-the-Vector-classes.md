@@ -12,5 +12,6 @@
 * [P0349R0 - Assumptions about the size of datapar](http://www.open-std.org/JTC1/SC22/WG21/docs/papers/2016/p0349r0.pdf)
 * [P0350R0 - Integrating datapar with parallel algorithms and executors](http://www.open-std.org/JTC1/SC22/WG21/docs/papers/2016/p0350r0.pdf)
 * [P0214R2 - Data-Parallel Vector Types & Operations](https://wg21.link/P0214R2)
+* [P0214R3 - Data-Parallel Vector Types & Operations](https://wg21.link/P0214R3)
 
 Repository of the papers: https://github.com/mattkretz/wg21-papers
