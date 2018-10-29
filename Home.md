@@ -6,7 +6,7 @@
 
 ![GCC Support](https://img.shields.io/badge/GCC-%3E=_4.8.1-orange.svg)
 ![Clang Support](https://img.shields.io/badge/Clang-%3E=_3.5-orange.svg)
-![ICC Support](https://img.shields.io/badge/ICC-%3E=_15.0.3-orange.svg)
+![ICC Support](https://img.shields.io/badge/ICC-%3E=_18-orange.svg)
 ![MSVC Support](https://img.shields.io/badge/MSVC-%3E=_2015-orange.svg)
 
 [![Build Status](https://travis-ci.org/VcDevel/Vc.svg?branch=master)](https://travis-ci.org/VcDevel/Vc)
