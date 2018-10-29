@@ -18,6 +18,7 @@ The following pages document background information on Vc and Vc development.
 ## Documentation
 Users of Vc will find the most important documentation in the API Documentation, which is generated via doxygen from the sources. Here are the most recent doxygen results:
 * [master](https://web-docs.gsi.de/~mkretz/Vc-master)
+* [1.4.0 release](https://web-docs.gsi.de/~mkretz/Vc-1.4.0)
 * [1.3.0 release](https://web-docs.gsi.de/~mkretz/Vc-1.3.0)
 * [1.2.0 release](https://web-docs.gsi.de/~mkretz/Vc-1.2.0)
 * [1.1.0 release](https://web-docs.gsi.de/~mkretz/Vc-1.1.0)
