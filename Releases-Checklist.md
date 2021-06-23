@@ -15,4 +15,5 @@
 * Push the release commits and the release tag.
 * Publish the release on GitHub.
 * Post the release link on Reddit.
+* Update the vcpkg port.
 * Update http://freshcode.club/projects/vc
