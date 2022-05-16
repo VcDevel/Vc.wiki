@@ -43,4 +43,4 @@
 * [P1915R0 - Expected Feedback from simd in the Parallelism TS 2](https://wg21.link/P1915R0)
 * [P1928R0 - Merge data-parallel types from the Parallelism TS 2](https://wg21.link/P1928R0)
 
-Repository of the papers: https://github.com/mattkretz/wg21-papers]
+Repository of the papers: https://github.com/mattkretz/wg21-papers
