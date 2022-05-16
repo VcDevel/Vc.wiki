@@ -1,5 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
-
 # Data-Parallel Programming with Vector Classes (Vc)
 
 [![license](https://img.shields.io/github/license/VcDevel/Vc.svg)](https://github.com/VcDevel/Vc/blob/master/LICENSE)
