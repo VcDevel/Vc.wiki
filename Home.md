@@ -9,10 +9,6 @@
 ![ICC Support](https://img.shields.io/badge/ICC-%3E=_18-orange.svg)
 ![MSVC Support](https://img.shields.io/badge/MSVC-%3E=_2015-orange.svg)
 
-[![Build Status](https://travis-ci.org/VcDevel/Vc.svg?branch=1.4)](https://travis-ci.org/VcDevel/Vc)
-[![Build status](https://ci.appveyor.com/api/projects/status/fg43pmufkxj91n37?svg=true)](https://ci.appveyor.com/project/mattkretz/vc)
-[![Build status](https://img.shields.io/badge/build-CDash-3867d1.svg)](https://cdash.gsi.de/?project=Vc)
-
 The following pages document background information on Vc and Vc development.
 
 ## Documentation
