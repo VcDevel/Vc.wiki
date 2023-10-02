@@ -15,6 +15,7 @@
 * Extract the docs tarball on web server.
 * Push the release commits and the release tag.
 * Publish the release on GitHub.
+* Make sure, the zenodoo DOI is up-to-date.
 * Post the release link on Reddit.
 * Update the vcpkg port.
 * Update http://freshcode.club/projects/vc
