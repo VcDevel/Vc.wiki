@@ -5,6 +5,7 @@
 * Verify that the Compiler Explorer header files is up to date (see `godbolt/*`).
 * Verify that the documentation builds without (bad) warnings and that it is not outdated.
 * Prepare a full changelog using `git cl` (https://gist.github.com/mattkretz/825f71edb9bbe9485504) and upload it to a new gist.
+    * `git cl` is an alias for `git log --no-merges --pretty=tformat:'* [`%h`](https://github.com/VcDevel/Vc/commit/%h) %s - %an'`
 * Prepare the release notes, summarizing the full changelog and closed issues.
 
 ## Release
